@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stego-hunter"
+version = "0.1.0"
+description = "Static hidden-data finder for files and images: appended data, embedded signatures, metadata, flagged strings, LSB steganography statistics, polyglot detection."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "EityQ" }]
+
+[project.scripts]
+stego-hunter = "stego_hunter.cli:main"
+
+[tool.setuptools]
+packages = ["stego_hunter"]
